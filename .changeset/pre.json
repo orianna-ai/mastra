@@ -187,6 +187,7 @@
     "fix-schema-compat-v4-string-format-drop",
     "fix-zod-v4-date-constraint-descriptions",
     "floppy-towns-notice",
+    "forty-carpets-unite",
     "fs-agents-cli",
     "fs-agents-deployer",
     "fs-agents-server-source",
@@ -222,6 +223,7 @@
     "studio-metrics-vnext-gate",
     "subagent-schema-cache",
     "thirty-candies-invite",
+    "true-clowns-divide",
     "turso-tenant-bootstrap-mastracode",
     "two-dancers-jam"
   ]

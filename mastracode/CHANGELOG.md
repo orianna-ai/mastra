@@ -1,5 +1,40 @@
 # mastracode
 
+## 0.27.0-alpha.10
+
+### Patch Changes
+
+- Added Mastra Code plugin support: ([#18658](https://github.com/mastra-ai/mastra/pull/18658))
+  - Install, scaffold, configure, block, and auto-update plugins with local-change backups.
+  - Load plugin tools in all modes, including streaming progress and subagent-style rendering.
+  - Load bundled plugin commands, skills, and plugin-provided system instructions.
+
+  Example:
+
+  ```ts
+  import { createTool, defineMastraCodePlugin, z } from 'mastracode/plugin';
+
+  export default defineMastraCodePlugin({
+    id: 'acme.tools',
+    tools: {
+      echo: {
+        tool: createTool({
+          id: 'echo',
+          inputSchema: z.object({ message: z.string() }),
+          execute: async ({ message }) => ({ message }),
+        }),
+      },
+    },
+  });
+  ```
+
+- Updated dependencies [[`6f578ac`](https://github.com/mastra-ai/mastra/commit/6f578acba84930b406b2a0700b17cfdfaf5aae56)]:
+  - @mastra/memory@1.22.0-alpha.3
+  - @mastra/core@1.48.0-alpha.10
+  - @mastra/hono@1.5.3-alpha.10
+  - @mastra/server@1.48.0-alpha.10
+  - @mastra/react@1.2.1-alpha.10
+
 ## 0.27.0-alpha.9
 
 ### Patch Changes
